@@ -1,0 +1,13 @@
+{
+  "name": "attendance-system",
+  "version": "1.0.0",
+  "description": "Web-based Employee Attendance Information System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.8.0",
+    "express": "^5.2.1"
+  }
+}
